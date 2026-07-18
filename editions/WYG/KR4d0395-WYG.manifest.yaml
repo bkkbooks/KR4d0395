@@ -24,10 +24,10 @@ assets:
   - {seq: 4, filename: KR4d0395_004-WYG.yaml, hash: 'sha256:974b5d4ba16ae03d8bc9d0e7437b5e231fef92403e00897eab90916bf97af3a1'}
   - {seq: 5, filename: KR4d0395_005-WYG.yaml, hash: 'sha256:c18caa6de91c240f7a351f54732520b954d48cab7bf4c1de143ecf32f6d8fa03'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4d0395_000-WYG.markers.yaml, hash: 'sha256:2d49957787352622eef2bdc7c5094b59350d33dbf6d5d0f7e13ce13b26aebfa7'}
-  - {seq: 1, role: markers, filename: assets/KR4d0395_001-WYG.markers.yaml, hash: 'sha256:903edca651d39b44bc8369c4df3bd285a003f419be095cbc84614b04c88f97f4'}
-  - {seq: 2, role: markers, filename: assets/KR4d0395_002-WYG.markers.yaml, hash: 'sha256:2268339d00f54e28c2721364e77b40ee42bf58eb82e081b7c819c2266a6b1813'}
-  - {seq: 3, role: markers, filename: assets/KR4d0395_003-WYG.markers.yaml, hash: 'sha256:40293c7140d8154585f755f6ccfac87aa09a4a64d69070f5829214a68a2f7eff'}
+  - {seq: 0, role: markers, filename: assets/KR4d0395_000-WYG.markers.yaml, hash: 'sha256:fb83ba8914c13843b8ae424534362b7a61b2fa3efeb8a245f9382e5005ab0bd5'}
+  - {seq: 1, role: markers, filename: assets/KR4d0395_001-WYG.markers.yaml, hash: 'sha256:b4aa6dcc63187b615ce4a4aae9e97ed13327f745be8f6423c907056be2fb207d'}
+  - {seq: 2, role: markers, filename: assets/KR4d0395_002-WYG.markers.yaml, hash: 'sha256:209645241ff97e3704e1f4eef91334ee5d1152f4da6752e09ec5fb2514275100'}
+  - {seq: 3, role: markers, filename: assets/KR4d0395_003-WYG.markers.yaml, hash: 'sha256:01f8d3b010a4d526793b14787fc33efe8f4630cde31aebd6a74545a1d3f8b57f'}
   - {seq: 4, role: markers, filename: assets/KR4d0395_004-WYG.markers.yaml, hash: 'sha256:0882b421642fa5663363934e00af7d20de7a6763650f43f16bf357efb35a0124'}
   - {seq: 5, role: markers, filename: assets/KR4d0395_005-WYG.markers.yaml, hash: 'sha256:7180fce08ab0303635e23b346c05b173bd4ca2e17f026a687f1aa2f4697f190b'}
 table_of_contents:
@@ -101,4 +101,4 @@ table_of_contents:
   label: 卷五
   type: section
   level: 1
-hash: sha256:59f61fa240da9c22987d420b38d1a85a3af83efaca1280419a53b45ad112601b
+hash: sha256:be7a60e1f2ea81af68a93ae5bab0b6da2e55c6026e2e683678b0f9c4cd26266e
